@@ -1,6 +1,6 @@
 import { useBookingsStore } from '../store/bookingsStore';
 import { Link } from 'react-router-dom';
-import { Calendar, MapPin } from 'lucide-react';
+import { Calendar } from 'lucide-react';
 
 export default function MyBookings() {
   const { bookings } = useBookingsStore();
@@ -9,7 +9,7 @@ export default function MyBookings() {
     <div className="pt-32 pb-20 px-6 md:px-20 min-h-screen bg-[#FDFBF7]">
       <div className="max-w-7xl mx-auto">
         <h1 className="text-5xl font-serif text-[#1A3C34] mb-8">My Bookings</h1>
-        
+
         {bookings.length === 0 ? (
           <div className="text-center py-20">
             <p className="text-gray-500 text-lg mb-6">You have no bookings yet.</p>

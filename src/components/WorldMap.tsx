@@ -45,6 +45,7 @@ export default function WorldMap() {
                                     stroke="#1A3C34"
                                     strokeWidth={0.5}
                                     style={{
+                                        // @ts-expect-error react-simple-maps style types
                                         default: { outline: "none" },
                                         hover: { fill: "#3E655B", outline: "none", transition: "all 250ms" },
                                         pressed: { outline: "none" },

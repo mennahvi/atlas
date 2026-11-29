@@ -1,7 +1,6 @@
 import { useState } from 'react';
 import { Star, Heart, MapPin } from 'lucide-react';
 import { motion } from 'framer-motion';
-import { useWishlistStore } from '../store/wishlistStore';
 
 interface HotelCardProps {
     image: string;
@@ -12,7 +11,7 @@ interface HotelCardProps {
     price: number;
 }
 
-export default function HotelCard({ image, name, location, rating, reviews, price }: HotelCardProps) {
+export default function HotelCard({ image, name, location, rating, price }: HotelCardProps) {
     const [isWishlisted, setIsWishlisted] = useState(false);
 
     return (

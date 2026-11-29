@@ -1,4 +1,16 @@
-export const destinationsData = [
+export interface Destination {
+    id: number;
+    title: string;
+    country: string;
+    image: string;
+    date: string;
+    duration: string;
+    price: string;
+    description?: string;
+    avgPrice?: string;
+}
+
+export const destinationsData: Destination[] = [
     { id: 1, title: "Amalfi Coast", country: "Italy", image: "/images/amalfi.jpg", date: "May 15 - May 22", duration: "7 Days", price: "$1,200" },
     { id: 2, title: "Santorini", country: "Greece", image: "/images/santorini.jpg", date: "Jun 10 - Jun 17", duration: "7 Days", price: "$1,500" },
     { id: 3, title: "Bali", country: "Indonesia", image: "/images/bali.jpg", date: "Jul 05 - Jul 15", duration: "10 Days", price: "$950" },
