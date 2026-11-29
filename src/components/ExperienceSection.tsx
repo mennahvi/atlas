@@ -27,8 +27,8 @@ export default function ExperienceSection() {
                 </p>
             </div>
 
-            <div className="flex justify-center items-center overflow-x-auto pb-8 px-4 scrollbar-hide">
-                <div className="flex items-center justify-center pl-4 md:pl-10">
+            <div className="flex justify-center md:justify-start lg:justify-center items-center overflow-x-auto pb-8 px-4 scrollbar-hide">
+                <div className="flex items-center justify-center md:justify-start lg:justify-center pl-4 md:pl-10">
                     {experiences.map((exp) => (
                         <ExperienceCard
                             key={exp.id}

@@ -30,9 +30,9 @@ export default function FeaturedStays() {
                         transition={{ duration: 0.5, delay: index * 0.1 }}
                         className="w-full relative group"
                     >
-                        <div className="flex flex-col md:flex-row h-auto md:h-[180px] bg-[#1A3C34] overflow-hidden rounded-2xl">
+                        <div className="flex flex-row h-[170px] md:h-[180px] bg-[#1A3C34] overflow-hidden rounded-2xl">
 
-                            <div className="w-full md:w-[50%] relative overflow-hidden h-[150px] md:h-full">
+                            <div className="w-[40%] md:w-[50%] relative overflow-hidden h-full">
                                 <img
                                     src={hotel.image}
                                     alt={hotel.name}
@@ -40,7 +40,7 @@ export default function FeaturedStays() {
                                 />
                             </div>
 
-                            <div className="w-full md:w-[50%] p-4 md:p-6 flex flex-row items-center justify-between relative">
+                            <div className="w-[60%] md:w-[50%] p-3 md:p-6 flex flex-row items-center justify-between relative">
 
                                 <div className="flex flex-col justify-center h-full">
                                     <div className="flex items-center space-x-2 text-[#C5A059] mb-1">
@@ -49,7 +49,7 @@ export default function FeaturedStays() {
                                         <span className="text-white/50 text-[10px]">({hotel.reviews} reviews)</span>
                                     </div>
 
-                                    <h3 className="text-xl md:text-2xl font-serif text-white mb-1 leading-tight">
+                                    <h3 className="text-lg md:text-2xl font-serif text-white mb-1 leading-tight">
                                         {hotel.name}
                                     </h3>
 

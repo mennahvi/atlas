@@ -5,9 +5,9 @@ export default function Footer() {
         <footer className="bg-[#1A3C34] text-white">
 
             <div className="border-b border-white/10">
-                <div className="max-w-7xl mx-auto px-6 md:px-20 py-16 flex flex-col md:flex-row items-center justify-between">
-                    <div className="mb-8 md:mb-0 text-center md:text-left">
-                        <h3 className="text-3xl font-serif mb-2">Join the Atlas Newsletter</h3>
+                <div className="max-w-7xl mx-auto px-6 md:px-20 py-8 md:py-16 flex flex-col md:flex-row items-center justify-between">
+                    <div className="mb-5 md:mb-0 text-center md:text-left">
+                        <h3 className="text-2xl md:text-3xl font-serif mb-2">Join the Atlas Newsletter</h3>
                         <p className="text-white/70 text-sm">Subscribe to get the latest offers, travel guides, and exclusive deals.</p>
                     </div>
                     <div className="flex w-full md:w-auto bg-white/10 backdrop-blur-md rounded-full p-1 border border-white/20">
@@ -23,7 +23,7 @@ export default function Footer() {
                 </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-6 md:px-20 py-16 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div className="max-w-7xl mx-auto px-6 md:px-20 py-8 md:py-16 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 md:gap-12">
 
                 <div className="col-span-1 md:col-span-1">
                     <span className="text-2xl font-serif font-bold tracking-wider block mb-4">ATLAS</span>
@@ -59,7 +59,7 @@ export default function Footer() {
 
                 <div>
                     <h4 className="font-semibold mb-4 text-[#C5A059]">Contact</h4>
-                    <ul className="space-y-4 text-sm text-white/70">
+                    <ul className="space-y-4 text-xs md:text-sm text-white/70">
                         <li className="flex items-start">
                             <MapPin size={18} className="mr-3 text-[#C5A059] shrink-0" />
                             <span>123 Travel Avenue,<br />New York, NY 10001</span>

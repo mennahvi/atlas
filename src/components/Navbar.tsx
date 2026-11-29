@@ -30,23 +30,28 @@ export default function Navbar({ onLanguageChange }: NavbarProps) {
                     </span>
                 </Link>
 
-                <div className="flex flex-row items-center flex-1 justify-end md:justify-between px-1 md:px-8 pt-8 md:py-6 gap-1 md:gap-0">
+                <div className="flex flex-row max-md:flex-wrap items-center flex-1 justify-end md:justify-between px-1 md:px-8 pt-8 md:py-6 gap-1 md:gap-0">
 
                     <div className="flex flex-row items-center gap-1.5 md:gap-6 mx-auto text-[8px] md:text-[13px] font-medium text-white whitespace-nowrap">
                         <Link to="/" className="hover:text-[#C5A059] transition-colors">Home</Link>
                         <Link to="/destinations" className="hover:text-[#C5A059] transition-colors">Discover</Link>
                         <Link to="/destinations" className="hover:text-[#C5A059] transition-colors">Destinations</Link>
                         <Link to="/" className="hover:text-[#C5A059] transition-colors">Stays</Link>
-                        <Link to="/" className="hover:text-[#C5A059] transition-colors">Experiences</Link>
+                        <Link to="/wishlist" className="hover:text-[#C5A059] transition-colors">Wishlist</Link>
                         <a href="#offers" className="hover:text-[#C5A059] transition-colors">Offers</a>
                     </div>
 
-                    <div className="hidden md:flex items-center space-x-3 ml-4">
+                    <div className="flex items-center space-x-3 ml-4 max-md:ml-0 max-md:w-full max-md:justify-end max-md:space-x-2">
+
+                        <Link to="/signin" className="text-white text-xs max-md:text-[9px] max-md:whitespace-nowrap font-medium hover:text-[#C5A059] transition-colors">
+                            Sign In
+                        </Link>
+                        <Link to="/my-bookings" className="text-white text-xs max-md:text-[9px] max-md:whitespace-nowrap font-medium hover:text-[#C5A059] transition-colors">My Bookings</Link>
 
                         <div className="relative">
                             <button
                                 onClick={() => setIsLangOpen(!isLangOpen)}
-                                className="flex items-center space-x-1 text-white text-xs font-medium px-3 py-1.5 rounded-full hover:bg-white/20 transition-colors"
+                                className="flex items-center space-x-1 text-white text-xs max-md:text-[9px] font-medium px-3 py-1.5 max-md:px-1.5 max-md:py-0.5 rounded-full hover:bg-white/20 transition-colors"
                             >
                                 <Globe size={14} />
                                 <span>{selectedLang.code}</span>
@@ -81,7 +86,7 @@ export default function Navbar({ onLanguageChange }: NavbarProps) {
                             </AnimatePresence>
                         </div>
 
-                        <button className="flex items-center space-x-2 bg-[#C5A059] text-white px-5 py-2 rounded-full text-xs font-medium hover:bg-[#b08d4a] transition-all shadow-sm">
+                        <button className="flex items-center space-x-2 max-md:space-x-1 bg-[#C5A059] text-white px-5 py-2 max-md:px-2.5 max-md:py-1 rounded-full text-xs max-md:text-[9px] max-md:whitespace-nowrap font-medium hover:bg-[#b08d4a] transition-all shadow-sm">
                             <span>Contact us</span>
                             <Phone size={12} />
                         </button>

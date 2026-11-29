@@ -9,8 +9,8 @@ export default function SearchBox() {
     const [destination, setDestination] = useState('');
     const [showSuggestions, setShowSuggestions] = useState(false);
 
-    const filteredDestinations = destinationsData.filter(dest => 
-        dest.title.toLowerCase().includes(destination.toLowerCase()) || 
+    const filteredDestinations = destinationsData.filter(dest =>
+        dest.title.toLowerCase().includes(destination.toLowerCase()) ||
         dest.country.toLowerCase().includes(destination.toLowerCase())
     );
 
@@ -20,17 +20,17 @@ export default function SearchBox() {
     };
 
     return (
-        <div className="absolute bottom-19 md:bottom-10 left-1/2 -translate-x-1/2 w-[95%] max-w-5xl z-30">
+        <div className="absolute bottom-4 md:bottom-10 left-1/2 -translate-x-1/2 w-[95%] max-w-5xl z-30">
             <div className="relative">
                 <div className="bg-white p-1 md:p-1 rounded-full shadow-2xl flex flex-row items-center justify-between border border-gray-100">
-                    
+
                     <div className="flex items-center px-2 md:px-6 w-1/3 min-w-[100px]">
                         <MapPin className="text-[#C5A059] mr-1 md:mr-3 shrink-0" size={14} />
                         <div className="flex flex-col w-full">
                             <span className="text-[8px] md:text-[10px] uppercase text-gray-500 font-semibold">Destination</span>
-                            <input 
-                                type="text" 
-                                placeholder="Where to?" 
+                            <input
+                                type="text"
+                                placeholder="Where to?"
                                 value={destination}
                                 onChange={(e) => {
                                     setDestination(e.target.value);
@@ -38,7 +38,7 @@ export default function SearchBox() {
                                 }}
                                 onFocus={() => setShowSuggestions(true)}
                                 onBlur={() => setTimeout(() => setShowSuggestions(false), 200)}
-                                className="outline-none bg-transparent text-[#1A3C34] font-medium w-full text-xs md:text-base placeholder-gray-400" 
+                                className="outline-none bg-transparent text-[#1A3C34] font-medium w-full text-xs md:text-base placeholder-gray-400"
                             />
                         </div>
                     </div>
@@ -59,7 +59,7 @@ export default function SearchBox() {
                         </div>
                     </div>
 
-                    <button 
+                    <button
                         onClick={() => navigate(`/search?destination=${destination}`)}
                         className="bg-[#1A3C34] hover:bg-[#112822] transition-colors text-white p-2 md:p-4 rounded-full flex items-center justify-center shrink-0 ml-1"
                     >
@@ -69,7 +69,7 @@ export default function SearchBox() {
 
                 <AnimatePresence>
                     {showSuggestions && destination.length > 0 && filteredDestinations.length > 0 && (
-                        <motion.div 
+                        <motion.div
                             initial={{ opacity: 0, y: -10 }}
                             animate={{ opacity: 1, y: 0 }}
                             exit={{ opacity: 0, y: -10 }}

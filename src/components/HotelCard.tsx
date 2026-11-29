@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Star, Heart, MapPin } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { useWishlistStore } from '../store/wishlistStore';
 
 interface HotelCardProps {
     image: string;

@@ -53,14 +53,13 @@ export default function DiscoverSection() {
                     </Link>
                 </div>
 
-                <div className="flex flex-col md:flex-row gap-6 h-auto md:h-[600px]">
-
+                <div className="flex flex-row gap-3 md:gap-6 h-[420px] md:h-[600px]">
                     <motion.div
                         initial={{ opacity: 0, x: -30 }}
                         whileInView={{ opacity: 1, x: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.6 }}
-                        className="w-full md:w-[60%] h-[300px] md:h-full"
+                        className="w-[60%] h-full"
                     >
                         <DestinationCard
                             id={destinations[0].id}
@@ -70,13 +69,13 @@ export default function DiscoverSection() {
                         />
                     </motion.div>
 
-                    <div className="w-full md:w-[40%] flex flex-col gap-6 h-full">
+                    <div className="w-[40%] flex flex-col gap-3 md:gap-6 h-full">
                         <motion.div
                             initial={{ opacity: 0, x: 30 }}
                             whileInView={{ opacity: 1, x: 0 }}
                             viewport={{ once: true }}
                             transition={{ duration: 0.6, delay: 0.2 }}
-                            className="h-[250px] md:h-1/2"
+                            className="h-1/2"
                         >
                             <DestinationCard
                                 id={destinations[1].id}
